@@ -1,0 +1,110 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="logInM.master.vb" Inherits="advSoftware.logInM" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Health & Diet Portal</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </asp:ContentPlaceHolder>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #a8e063, #56ab2f);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-box {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            text-align: left;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .login-box h2 {
+            margin-bottom: 20px;
+            color: #388e3c;
+            text-align: center;
+        }
+
+        .login-box label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .login-box input[type="text"],
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .login-box input[type="text"]:focus,
+        .login-box input[type="password"]:focus {
+            border-color: #66bb6a;
+            outline: none;
+        }
+
+        .login-box input[type="submit"],
+        .login-box button,
+        .login-box .btn {
+            background-color: #66bb6a;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-box input[type="submit"]:hover,
+        .login-box button:hover,
+        .login-box .btn:hover {
+            background-color: #388e3c;
+        }
+
+        .login-box a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #2e7d32;
+            text-decoration: none;
+            font-size: 0.95em;
+        }
+
+        .login-box a:hover {
+            text-decoration: underline;
+        }
+
+        .error {
+            color: red;
+            font-size: 0.9em;
+            margin-top: 10px;
+            display: block;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <div class="login-box">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        </div>
+    </form>
+</body>
+</html>

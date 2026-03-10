@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35325.158
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "advSoftware", "advSoftware\advSoftware.vbproj", "{F9E0AE45-15B3-4261-A4E8-5CD8E3E83C59}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "HealthAppTests", "HealthAppTests\HealthAppTests.vbproj", "{2545842E-3DEE-4729-AC59-A652D7306CD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9E0AE45-15B3-4261-A4E8-5CD8E3E83C59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9E0AE45-15B3-4261-A4E8-5CD8E3E83C59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9E0AE45-15B3-4261-A4E8-5CD8E3E83C59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9E0AE45-15B3-4261-A4E8-5CD8E3E83C59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2545842E-3DEE-4729-AC59-A652D7306CD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2545842E-3DEE-4729-AC59-A652D7306CD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2545842E-3DEE-4729-AC59-A652D7306CD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2545842E-3DEE-4729-AC59-A652D7306CD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86A46946-BB7D-4DA5-8D38-CA7A05E39CEA}
+	EndGlobalSection
+EndGlobal

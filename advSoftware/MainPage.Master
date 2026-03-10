@@ -1,0 +1,135 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="MainPage.master.vb" Inherits="advSoftware.MainPage" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Main Page</title>
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+    <style type="text/css">
+        /* Reset styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .greeting-label {
+    font-weight: bold;
+    color: darkgreen;
+    margin-left: 10px;
+}
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f0f0;
+        }
+        /* Full screen container using flexbox */
+        .container {
+            display: flex;
+            height: 100vh;
+            width: 100%;
+        }
+        /* Sidebar styles */
+        .sidebar {
+            width: 250px;  /* Increased sidebar width */
+            background-color: #66ff33;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .menu-item {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;  /* Align icon and button vertically */
+        }
+        .menu-item img {
+            width: 32px;
+            height: 32px;
+        }
+        /* Button styles: same background as sidebar and no border */
+        .menu-item button,
+        .menu-item input[type="submit"],
+        .menu-item input[type="button"] {
+            background-color: #66ff33;
+            border: none;
+            color: #333; /* Text color; adjust as desired */
+            font-family: "Berlin Sans FB", sans-serif;
+            font-size: 14px;
+            padding: 8px 12px;
+            margin-left: 10px;  /* Gap between icon and button */
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        /* Hover effect: change background and text color on hover */
+        .menu-item button:hover,
+        .menu-item input[type="submit"]:hover,
+        .menu-item input[type="button"]:hover {
+            background-color: #55dd22;  /* Slightly darker or different shade */
+            color: #fff;
+        }
+        /* Main content styles */
+        .main-content {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .auto-style1 {
+            margin-left: 43px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="container">
+            <!-- Sidebar -->
+            
+            <div class="sidebar">
+
+ 
+                    <asp:Label ID="lblGreeting" runat="server" CssClass="greeting-label"></asp:Label>
+                    <br />
+                    <br />
+                     
+                <div class="menu-item">
+                    <img src="Resources/home.png" alt="Home" />
+                    <asp:Button ID="Button2" runat="server" Text="My Data" BorderStyle="None" Width="159px" BackColor="#66FF33" Font-Size="Medium" />
+                </div>
+                <br />
+                <div class="menu-item">
+                    <img src="Resources/healthy-food.png" alt="Recipes" />
+                    <asp:Button ID="Button6" runat="server" Text="Food" BorderStyle="None" Width="160px" BackColor="#66FF33" Font-Size="Medium" CssClass="auto-style1" />
+                </div>
+                <br />
+                <div class="menu-item">
+                    <img src="Resources/recipe-book.png" alt="Recipe Book" />
+                    <asp:Button ID="Button5" runat="server" Text="Recipes" BorderStyle="None" Width="160px" BackColor="#66FF33" Font-Size="Medium" />
+                </div>
+                <br />
+                <div class="menu-item">
+                    <img src="Resources/chat.png" alt="Contact Us" />
+                    <asp:Button ID="Button3" runat="server" Text="Contact Us" BorderStyle="None" Width="160px" BackColor="#66FF33" Font-Size="Medium" />
+                </div>
+                
+                <br/><br/><br/><br/><br/><br/><br/><br/>
+                <br />
+                <br />
+                <br />
+                <br/>
+                <br/>
+                <div class="menu-item">
+                    <img src="Resources/logout.png" alt="Contact Us" />
+                    <asp:Button ID="Button4" runat="server" Text="Log Out" BorderStyle="None" Width="160px" BackColor="#66FF33" Font-Size="Medium" />
+                </div>
+            </div>
+            <!-- Main Content Area -->
+            <div class="main-content">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    <!-- Page-specific content goes here -->
+                </asp:ContentPlaceHolder>
+            </div>
+
+        </div>
+    </form>
+</body>
+</html>
